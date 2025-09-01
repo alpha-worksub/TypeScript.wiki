@@ -1,4 +1,3 @@
-````markdown
 # Installation Guide
 
 Welcome to the **TypeScript Installation Guide**.  
