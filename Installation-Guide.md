@@ -67,3 +67,42 @@ TypeScript integrates with many editors, but **Visual Studio Code** provides the
 
 ---
 
+## Troubleshooting
+This section covers common issues you may encounter while installing or using TypeScript.
+
+---
+
+## 1. `tsc` Command Not Found
+**Cause:** TypeScript may not be installed globally, or your PATH is not updated.  
+**Solution:**  
+- Run `npm install -g typescript` again.  
+- Ensure your npm global bin directory is in your PATH.  
+  ```bash
+  npm bin -g
+````
+2. Compilation Errors
+
+**Cause:** Your `tsconfig.json` may have incorrect settings or your code uses unsupported syntax.
+**Solution:**
+
+* Run `npx tsc --init` to regenerate a fresh `tsconfig.json`.
+* Check that your TypeScript version supports the features you're using.
+
+3. Outdated TypeScript Version
+
+**Cause:** Old version of TypeScript is installed.
+**Solution:**
+Update to the latest version:
+
+```bash
+npm install -g typescript@latest
+```
+4. Type Definitions Missing
+
+**Cause:** Some libraries require `@types` packages.
+**Solution:**
+Install the relevant type definitions:
+
+```bash
+npm install --save-dev @types/<library-name>
+```
